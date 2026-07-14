@@ -1,0 +1,18 @@
+# Định dạng file nén
+*.zip
+*.rar
+
+# Các thư mục chứa ảnh dữ liệu
+train/
+valid/
+test/
+
+# Thư mục xuất kết quả của YOLO
+runs/
+Ket_Qua_Train/
+
+# Các file rác của môi trường Python
+venv/
+env/
+__pycache__/
+*.pyc
